@@ -237,8 +237,14 @@
     }
   ],
   "notes": {
-    "threat": "Brightness is the share of simulated years a large fire burned the cell under 2040\u20132054 weather. The scale tops out at the 98th percentile, 41.5 of 10,000 simulated years. Color is the fuel group.",
-    "fuels": "LANDFIRE LF2022 fire-behavior fuel model. Relief is LF2020 elevation.",
-    "change": "Ember where the 2047 probability is higher than 2004\u20132018. Slate where it is lower. The stretch is the 98th percentile of the absolute difference."
+    "threat": "Threat: brightness is how often the later-climate runs burned the cell. The brightest cells are at or above 41.5 of 10,000 simulated years.",
+    "fuels": "Fuels: LANDFIRE Scott and Burgan fuel models, with elevation as relief. Urban, crops, water, and barren stay dark.",
+    "change": "Change: ember where the later climate is higher than 2004\u20132018, slate where it is lower."
+  },
+  "caption": {
+    "body": "Each cell is 270 m. Color is the LANDFIRE fuel group. The numbers come from USFS FSim (Riley et al. 2025): two large-fire simulations on the same 2020 vegetation, one with 2004\u20132018 weather and one with that weather shifted to 2040\u20132054. A cell value is the share of simulated years a large fire burned it, not a fire-return interval. Added up, those shares equal about 23,400 acres a year recently and about 20,400 acres a year under the later climate. Published county means fall in 75 of 95 counties.",
+    "threat": "Threat: brightness is how often the later-climate runs burned the cell. The brightest cells are at or above 41.5 of 10,000 simulated years.",
+    "fuels": "Fuels: LANDFIRE Scott and Burgan fuel models, with elevation as relief. Urban, crops, water, and barren stay dark.",
+    "change": "Change: ember where the later climate is higher than 2004\u20132018, slate where it is lower."
   }
 }

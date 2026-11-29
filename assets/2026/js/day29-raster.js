@@ -4,8 +4,8 @@
   var embed = document.documentElement.classList.contains("d29-embed");
   var stage = document.getElementById("d29-stage");
   var img = document.getElementById("d29-map");
-  var summary = document.getElementById("d29-summary");
-  var note = document.getElementById("d29-note");
+  var captionLead = document.getElementById("d29-caption-lead");
+  var captionBody = document.getElementById("d29-caption-body");
   var legend = document.getElementById("d29-legend");
   var readout = document.getElementById("d29-readout");
   var box = document.getElementById("d29-aoi");
@@ -182,7 +182,7 @@
     buttons.forEach(function (button) {
       button.setAttribute("aria-pressed", button.getAttribute("data-mode") === next ? "true" : "false");
     });
-    if (meta) note.textContent = meta.notes[next];
+    if (meta && captionLead) captionLead.textContent = meta.caption[next];
     if (meta) drawLegend();
   }
 
@@ -291,8 +291,8 @@
     .then(function (payload) {
       meta = payload;
       payload.fuels.forEach(function (fuel) { fuels[fuel.index] = fuel; });
-      summary.textContent = payload.summary;
-      note.textContent = payload.notes.threat;
+      if (captionBody) captionBody.textContent = payload.caption.body;
+      if (captionLead) captionLead.textContent = payload.caption.threat;
       drawLegend();
       return Promise.all([loadCanvas("values.png"), loadCanvas("recent.png")]);
     })
@@ -301,7 +301,7 @@
       recentGrid = grids[1];
     })
     .catch(function () {
-      summary.textContent = "The raster metadata did not load.";
+      if (captionBody) captionBody.textContent = "The raster metadata did not load.";
     });
 
   img.addEventListener("load", layout);

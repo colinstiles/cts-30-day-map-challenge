@@ -427,6 +427,31 @@ def main() -> None:
         f"{expected_recent:,} acres a year under 2004–2018 weather and about "
         f"{expected_future:,} under 2040–2054 weather.{county_sentence}"
     )
+    caption = {
+        "body": (
+            "Each cell is 270 m. Color is the LANDFIRE fuel group. The numbers "
+            "come from USFS FSim (Riley et al. 2025): two large-fire simulations "
+            "on the same 2020 vegetation, one with 2004–2018 weather and one with "
+            "that weather shifted to 2040–2054. A cell value is the share of "
+            "simulated years a large fire burned it, not a fire-return interval. "
+            f"Added up, those shares equal about {expected_recent:,} acres a year "
+            f"recently and about {expected_future:,} acres a year under the later "
+            f"climate.{county_sentence}"
+        ),
+        "threat": (
+            "Threat: brightness is how often the later-climate runs burned the cell. "
+            "The brightest cells are at or above "
+            f"{simulated_years(scale98)}."
+        ),
+        "fuels": (
+            "Fuels: LANDFIRE Scott and Burgan fuel models, with elevation as relief. "
+            "Urban, crops, water, and barren stay dark."
+        ),
+        "change": (
+            "Change: ember where the later climate is higher than 2004–2018, "
+            "slate where it is lower."
+        ),
+    }
     fuels_meta = [
         {
             "index": index_of[code],
@@ -456,18 +481,11 @@ def main() -> None:
         "recentPercentile": recent_p98,
         "fuels": fuels_meta,
         "groups": groups,
+        "caption": caption,
         "notes": {
-            "threat": (
-                "Brightness is the share of simulated years a large fire burned the cell "
-                f"under 2040–2054 weather. The scale tops out at the 98th percentile, "
-                f"{simulated_years(scale98)}. Color is the fuel group."
-            ),
-            "fuels": "LANDFIRE LF2022 fire-behavior fuel model. Relief is LF2020 elevation.",
-            "change": (
-                "Ember where the 2047 probability is higher than 2004–2018. "
-                "Slate where it is lower. The stretch is the 98th percentile "
-                "of the absolute difference."
-            ),
+            "threat": caption["threat"],
+            "fuels": caption["fuels"],
+            "change": caption["change"],
         },
     }
     (OUT / "meta.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")

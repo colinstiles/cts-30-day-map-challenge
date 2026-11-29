@@ -2,7 +2,7 @@
 
 **Date:** November 29, 2026
 **Theme:** Raster
-**Title:** Same fuels, a 2047 climate
+**Title:** Tennessee large-fire odds under a 2047 climate
 **Tools:** Python, LANDFIRE, FSim
 
 ## What is drawn
@@ -13,7 +13,7 @@ Threat brightens each cell by the annual chance a large fire burns it under weat
 
 The pointer reads the cell: fuel model, both probabilities as a share of simulated years, the percent change, and slope. Burn probability is times burned divided by simulated years. It is not a fire-return interval, so the pointer does not say "1 year in N."
 
-Summed over every Tennessee cell whose center falls in the state, the probabilities come to about 23,400 acres a year under 2004–2018 weather and about 20,400 under 2040–2054 weather. That is a sum of cell probabilities, not the footprint of one fire. In the published county table, the mean falls in 75 of 95 counties. The largest falls are the eastern mountain counties. The rises are small and mostly in the west. The picture leaves LF2022 urban, agriculture, water, and barren dark, but those cells still hold about 1,800 acres a year of simulated probability from the 2020 landscape, and the acre total keeps them. A burnable-only sum is about 21,700 to 18,900 and the same 13% drop. The figures are rewritten into `meta.json` by the build script.
+Summed over every Tennessee cell whose center falls in the state, the probabilities come to about 23,400 acres a year under 2004–2018 weather and about 20,400 under 2040–2054 weather. That is a sum of cell probabilities, not the footprint of one fire. In the published county table, the mean falls in 75 of 95 counties. The largest falls are the eastern mountain counties. The rises are small and mostly in the west. The picture leaves LF2022 urban, agriculture, water, and barren dark, but those cells still hold about 1,800 acres a year of simulated probability from the 2020 landscape, and the acre total keeps them. A burnable-only sum is about 21,700 to 18,900 and the same 13% drop. The figures are rewritten into `meta.json` by the build script. The page puts that explanation in one caption at the lower right. The first sentence follows Threat, Fuels, or Change. The rest of the box stays the same.
 
 ## What the model is
 
