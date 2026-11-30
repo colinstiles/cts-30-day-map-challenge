@@ -714,9 +714,8 @@
 **Tools:** Pen and paper
 
 ### Map ideas
-- **Left hand** — hand-draw a Tennessee map (state outline, rivers, cities) with the non-dominant left hand
+- **Left hand** — a Tennessee map (state outline, rivers, cities) drawn with the non-dominant left hand. The photograph is `2026/day-30/day-30.jpg`
 - Keep the subject simple. The left-hand constraint is the point
-- Photograph or scan the drawing as the final deliverable
 
 ### Hyperlink
 - No external source. The drawing is the map
