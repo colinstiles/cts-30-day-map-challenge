@@ -10,7 +10,7 @@
 # Core Data & Spatial Analysis
 pandas==3.1.0  # arcgis==2.4.4 requires pandas>=3,<4
 numpy==2.4.6  # arcgis==2.4.4 requires numpy>=2.3,<3; 2.5 has no Python 3.11 wheel
-geopandas==0.14.4
+geopandas==1.1.2  # fixes GHSA-6497-prx7-gpmq in to_postgis
 matplotlib==3.8.4
 seaborn==0.13.2
 folium==0.20.0
