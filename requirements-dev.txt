@@ -9,7 +9,7 @@
 
 -r requirements.txt
 
-jupyterlab==4.6.4
+jupyterlab==4.6.6
 
 # Code Quality & Formatting
 ruff==0.4.8
