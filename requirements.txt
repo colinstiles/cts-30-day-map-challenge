@@ -8,7 +8,8 @@
 # =============================================================================
 
 # Core Data & Spatial Analysis
-pandas==2.2.2
+pandas==3.1.0  # arcgis==2.4.4 requires pandas>=3,<4
+numpy==2.4.6  # arcgis==2.4.4 requires numpy>=2.3,<3; 2.5 has no Python 3.11 wheel
 geopandas==0.14.4
 matplotlib==3.8.4
 seaborn==0.13.2
@@ -16,11 +17,11 @@ folium==0.20.0
 pyogrio==0.8.0
 
 # ESRI & ArcGIS Online
-arcgis==2.2.0.4
+arcgis==2.4.4
 
 # Environment Variables & Networking
 python-dotenv==1.0.1
-requests==2.31.0  # arcgis==2.2.0.4 requires requests<2.32.0
+requests==2.34.2  # arcgis==2.4.4 requires requests>=2.32.3,<3
 
 # Pin indirect file/config parsers too so installations are reproducible.
 openpyxl==3.1.5  # For pandas to read .xlsx files
