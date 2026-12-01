@@ -14,7 +14,7 @@ geopandas==1.2.0  # fixes GHSA-6497-prx7-gpmq in to_postgis
 matplotlib==3.8.4
 seaborn==0.13.2
 folium==0.20.0
-pyogrio==0.8.0
+pyogrio==0.13.0
 
 # ESRI & ArcGIS Online
 arcgis==2.4.4
