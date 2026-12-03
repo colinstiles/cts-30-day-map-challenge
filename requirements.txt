@@ -7,22 +7,36 @@
 # To install: pip install -r requirements.txt
 # =============================================================================
 
-# Core Data & Spatial Analysis
-pandas==3.1.0  # arcgis==2.4.4 requires pandas>=3,<4
-numpy==2.4.6  # arcgis==2.4.4 requires numpy>=2.3,<3; 2.5 has no Python 3.11 wheel
-geopandas==1.2.0  # fixes GHSA-6497-prx7-gpmq in to_postgis
-matplotlib==3.8.4
+# Python 3.11 (.python-version). WSL uses .venv; Windows uses .venv-win.
+# arcgis 2.4 needs Python >=3.11, numpy>=2.3, pandas>=3, and requests>=2.32.3.
+
+# Core data and spatial analysis
+numpy==2.4.6  # 2.5 has no Python 3.11 wheel
+pandas==3.1.2
+geopandas==1.2.1  # 1.2.0 fixes GHSA-6497-prx7-gpmq in to_postgis
+matplotlib==3.11.2
 seaborn==0.13.2
 folium==0.20.0
-pyogrio==0.8.0
+pyogrio==0.13.0
+shapely==2.2.0
+pyproj==3.7.2
 
-# ESRI & ArcGIS Online
+# Rasters and terrain used by the 2026 scripts
+rasterio==1.4.4
+rioxarray==0.19.0
+xarray==2026.9.0
+scipy==1.17.1
+Pillow==11.3.0
+py3dep==0.19.0
+forge3d==1.52.0
+
+# ESRI ArcGIS Online API. arcpy stays an ArcGIS Pro desktop install.
 arcgis==2.4.4
 
-# Environment Variables & Networking
-python-dotenv==1.2.2
-requests==2.34.2  # arcgis==2.4.4 requires requests>=2.32.3,<3
+# Environment variables and networking
+python-dotenv==1.2.4
+requests==2.34.2
 
-# Pin indirect file/config parsers too so installations are reproducible.
-openpyxl==3.1.5  # For pandas to read .xlsx files
-PyYAML==6.0.2
+# File and config parsers
+openpyxl==3.1.5
+PyYAML==6.0.4

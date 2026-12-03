@@ -9,9 +9,10 @@
 
 -r requirements.txt
 
-jupyterlab==4.6.6
+jupyterlab==4.6.7
+ipykernel==6.31.0
 
-# Code Quality & Formatting
-ruff==0.4.8
+# Code quality and tests
+ruff==0.17.6
 pytest==9.2.0
-pre-commit==3.7.1
+pre-commit==3.8.0

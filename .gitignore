@@ -28,7 +28,8 @@ data/processed/*
 
 # Python & Virtual Environments
 venv/
-.venv/
+.venv
+.venv-win
 env/
 __pycache__/
 *.pyc
