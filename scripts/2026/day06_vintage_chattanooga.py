@@ -6,8 +6,8 @@ Open-source stack: py3dep (hillshade), rasterio/rioxarray (align), matplotlib (e
 
 Prerequisites
 -------------
-1. pip install -r 2026/06_vintage/requirements.txt
-   (py3dep, rasterio, rioxarray, matplotlib)
+1. bash scripts/setup.sh
+   (py3dep, rasterio, rioxarray, matplotlib come from the locked repo environment)
 2. Download an HTMC GeoTIFF from TopoView for Chattanooga, TN:
    https://ngmdb.usgs.gov/topoview/
    Preferred: Chattanooga 1:24,000 (1940 / printed 1956)
@@ -73,7 +73,7 @@ def _require_imports(require_py3dep: bool = True):
         raise SystemExit(
             "Missing packages: "
             + ", ".join(missing)
-            + "\nInstall with: pip install -r 2026/06_vintage/requirements.txt"
+            + "\nInstall with: bash scripts/setup.sh"
         )
 
 

@@ -35,6 +35,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .pytest_cache/
+.ruff_cache/
 .coverage
 
 # Python Build Artifacts
@@ -46,9 +47,7 @@ build/
 node_modules/
 
 # Environment Variables (Keep secrets safe!)
-.env
-.env.*
-.env.local
+.env*
 !.env.example
 
 # Certificates, private keys, and local credential stores

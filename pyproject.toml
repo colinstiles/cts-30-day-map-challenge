@@ -1,0 +1,52 @@
+[project]
+name = "cts-30-day-map-challenge"
+version = "0.1.0"
+description = "Colin Stiles 30 Day Map Challenge gallery and yearly map workflows."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy==2.4.6",
+    "pandas==3.1.2",
+    "geopandas==1.2.1",
+    "matplotlib==3.11.2",
+    "seaborn==0.13.2",
+    "folium==0.20.0",
+    "pyogrio==0.13.0",
+    "shapely==2.2.0",
+    "pyproj==3.7.2",
+    "rasterio==1.4.4",
+    "rioxarray==0.19.0",
+    "xarray==2026.9.0",
+    "scipy==1.17.1",
+    "Pillow==11.3.0",
+    "py3dep==0.19.0",
+    "forge3d==1.52.0",
+    "arcgis==2.4.4",
+    "python-dotenv==1.2.4",
+    "requests==2.34.2",
+    "openpyxl==3.1.5",
+    "PyYAML==6.0.4",
+]
+
+[dependency-groups]
+dev = [
+    "jupyterlab==4.6.7",
+    "ipykernel==6.31.0",
+    "ruff==0.17.6",
+    "pytest==9.2.0",
+    "pre-commit==3.8.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py313"
+
+[tool.ruff.lint]
+# Keep the historical default rule set so CI checks syntax and pyflakes
+# without rewriting existing map scripts for Ruff 0.17's expanded defaults.
+select = ["E4", "E7", "E9", "F"]

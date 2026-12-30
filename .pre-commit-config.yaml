@@ -1,5 +1,5 @@
 # Pre-commit hooks for code quality and consistency
-# Install: pip install pre-commit
+# Install: bash scripts/setup.sh
 # Setup: pre-commit install
 # Run manually: pre-commit run --all-files
 

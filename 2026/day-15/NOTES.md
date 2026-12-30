@@ -8,10 +8,10 @@
 
 ## Setup
 
-From the repository root, with the repo requirements installed:
+From the repository root, after `bash scripts/setup.sh`:
 
 ```text
-python scripts/build_day15_inside_out.py
+uv run python scripts/2026/build_day15_inside_out.py
 ```
 
 `--refresh` ignores the cached park polygon and the 3DEP GeoTIFF. `--no-forge` skips the path-traced plate. `--samples` sets forge3d samples per pixel (default 4).

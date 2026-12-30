@@ -1,0 +1,10 @@
+{
+  "install": "bash scripts/setup.sh",
+  "start": "bash -lc 'export PATH=\"$HOME/.local/bin:$PATH\"; uv run python -m http.server 8080 --bind 0.0.0.0'",
+  "ports": [
+    {
+      "port": 8080,
+      "name": "gallery"
+    }
+  ]
+}

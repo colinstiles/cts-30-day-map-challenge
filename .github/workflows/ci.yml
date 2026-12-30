@@ -2,8 +2,6 @@ name: Validate
 
 on:
   pull_request:
-  push:
-    branches: [main]
 
 permissions:
   contents: read
@@ -14,19 +12,15 @@ jobs:
     steps:
       # Pinned to immutable revisions; Dependabot maintains these references.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: "3.11"
-      - name: Install system dependencies for arcgis (Kerberos headers)
-        run: sudo apt-get update && sudo apt-get install -y libkrb5-dev
-      - name: Create isolated environment
-        run: python -m venv .venv
-      - name: Install development dependencies
-        run: .venv/bin/python -m pip install --upgrade pip && .venv/bin/python -m pip install -r requirements-dev.txt
+
+      - name: Set up environment
+        run: bash scripts/setup.sh
+
+      - name: Sync locked dependencies
+        run: uv sync --locked
+
       - name: Lint Python
-        run: .venv/bin/ruff check .
-      - name: Check Python syntax
-        run: .venv/bin/python -m compileall -q src scripts
-      - name: Run tests when present
-        run: |
-          if [ -d tests ]; then .venv/bin/pytest -q; fi
+        run: uv run ruff check .
+
+      - name: Run tests
+        run: uv run pytest

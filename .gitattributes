@@ -26,6 +26,8 @@ NOTICE text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
 .env.example text eol=lf
+uv.lock text eol=lf
+.python-version text eol=lf
 
 # Binary files
 *.shp binary

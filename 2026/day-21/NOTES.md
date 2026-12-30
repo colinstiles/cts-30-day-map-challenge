@@ -12,8 +12,8 @@
 From the repository root:
 
 ```text
-pip install -r requirements.txt
-python scripts/2026/build_day21_osm.py
+bash scripts/setup.sh
+uv run python scripts/2026/build_day21_osm.py
 ```
 
 `--refresh` ignores the cached ohsomeNow response, the World Bank population CSV, and the Natural Earth download. Those files live in `data/2026/raw/`, which is gitignored. The country table written for the sheet is `2026/day-21/contributors.csv`.
