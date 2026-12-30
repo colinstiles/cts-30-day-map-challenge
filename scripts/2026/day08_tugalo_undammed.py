@@ -11,8 +11,8 @@ valley for utopia, then exports:
 
 Usage
 -----
-  pip install -r 2026/08_utopia/requirements.txt
-  python scripts/day08_tugalo_undammed.py
+  bash scripts/setup.sh
+  uv run python scripts/2026/day08_tugalo_undammed.py
 
   # If USGS 3DEP is down, use OpenTopography global DEM (non-USGS):
   python scripts/day08_tugalo_undammed.py --source opentopo
@@ -83,7 +83,7 @@ def _require_imports(need_py3dep: bool = False) -> None:
         raise SystemExit(
             "Missing packages: "
             + ", ".join(missing)
-            + "\nInstall with: pip install -r 2026/08_utopia/requirements.txt"
+            + "\nInstall with: bash scripts/setup.sh"
         )
 
 

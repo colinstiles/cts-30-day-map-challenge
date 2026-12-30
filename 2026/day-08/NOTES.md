@@ -23,16 +23,16 @@ Tugalo Dam (1923) drowned ~597 acres at the Tallulah–Chattooga confluence. Uto
 ## Setup / run
 
 ```text
-pip install -r 2026/08_utopia/requirements.txt
-python scripts/day08_tugalo_undammed.py
+bash scripts/setup.sh
+uv run python scripts/2026/day08_tugalo_undammed.py
 ```
 
 If USGS 3DEP is down (504 / WMS unavailable):
 
 ```text
-python scripts/day08_tugalo_undammed.py --source opentopo
+uv run python scripts/2026/day08_tugalo_undammed.py --source opentopo
 # optional: export OPENTOPOGRAPHY_API_KEY=...  (else uses OT demo key)
-# or: python scripts/day08_tugalo_undammed.py --dem data/raw/tugalo_dem.tif
+# or: uv run python scripts/2026/day08_tugalo_undammed.py --dem data/raw/tugalo_dem.tif
 ```
 
 Behind Zscaler, trust the corporate cert if HTTPS fails.

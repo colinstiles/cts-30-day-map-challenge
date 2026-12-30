@@ -11,8 +11,8 @@
 From the repository root:
 
 ```text
-pip install -r requirements.txt
-python scripts/build_day11_sound.py
+bash scripts/setup.sh
+uv run python scripts/2026/build_day11_sound.py
 ```
 
 `shapely` comes in with `geopandas`. `--refresh` ignores the cached boundary, cemetery, city node, 3DEP GeoTIFF, and audibility grid.

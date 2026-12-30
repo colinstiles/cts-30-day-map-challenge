@@ -11,7 +11,7 @@
 From the repository root:
 
 ```text
-python scripts/build_day13_basemap.py
+uv run python scripts/2026/build_day13_basemap.py
 ```
 
 The script reads Esri’s public World Basemap v2 style and writes `2026/13_interactions/human-geography-dark.json`. It keeps land, water, cities, roads, railways, and boundaries, and recolors them dark. The named ArcGIS Human Geography Dark style needs a token, so the page does not call that service. Re-run the script only to refresh the style. The frames themselves are `2026/13_interactions/episodes.json`.

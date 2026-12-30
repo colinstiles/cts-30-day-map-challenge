@@ -294,7 +294,7 @@ def sample_wui(lon: np.ndarray, lat: np.ndarray, raster: Path) -> np.ndarray:
     except ImportError as exc:
         raise SystemExit(
             "rasterio is required to read the Carlson WUI raster. "
-            "Install it with: pip install -r 2026/08_utopia/requirements.txt"
+            "Install it with: bash scripts/setup.sh"
         ) from exc
     with rasterio.open(raster) as src:
         crs = src.crs or rasterio.crs.CRS.from_proj4(AEA_WGS84)
@@ -330,7 +330,7 @@ def class_land_shares(county: gpd.GeoDataFrame, raster: Path) -> dict[int, float
     except ImportError as exc:
         raise SystemExit(
             "rasterio is required to read the Carlson WUI raster. "
-            "Install it with: pip install -r 2026/08_utopia/requirements.txt"
+            "Install it with: bash scripts/setup.sh"
         ) from exc
     from shapely.geometry import mapping
 

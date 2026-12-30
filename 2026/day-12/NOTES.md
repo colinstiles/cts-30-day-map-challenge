@@ -11,8 +11,8 @@
 From the repository root:
 
 ```text
-pip install -r requirements.txt
-python scripts/build_day12_power.py
+bash scripts/setup.sh
+uv run python scripts/2026/build_day12_power.py
 ```
 
 The occupied-area files in `data/raw/day12/` are a monthly series. The first file is 8 July 2024. Each later month keeps the last day of that month, and the newest file is the latest snapshot on or before 12 November 2026. `--download-only` refreshes that batch and removes snapshots that are no longer in it. `--weekly-2026` writes a separate weekly series, every Tuesday from 6 January 2026 through 10 November 2026 plus 12 November 2026, into `data/raw/day12/weekly-2026/`. Those files carry `color_hex` and RGB fields because the mirror polygons have no color. `--weekly-diff` differences each later week against 6 January 2026 and writes the opened change polygons to `weekly-2026/gained/` (clay `#A15C38`) and `weekly-2026/retaken/` (green `#3E6B58`). `--weekly-map` draws the sheet and the gallery time map from that same weekly series. `scripts/day12_to_gdb.py` writes the same fields onto every Day 12 feature class and saves a matching layer file in `day12_layers` next to `2026.gdb`. Add the layer file to the map; the feature class by itself uses Pro's default symbol. Both `data/raw/day12/` and `data/processed/day12/` are gitignored.

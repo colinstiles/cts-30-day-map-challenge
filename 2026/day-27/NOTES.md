@@ -8,10 +8,10 @@
 
 ## Setup
 
-From the repository root, with the repo requirements and forge3d installed:
+From the repository root, after `bash scripts/setup.sh`:
 
 ```text
-python scripts/2026/build_day27_forge.py
+uv run python scripts/2026/build_day27_forge.py
 ```
 
 `--refresh` ignores the cached watershed, NHD GeoJSON, and 3DEP GeoTIFF. `--frames` sets the orbit length (default 24). `--no-render` prepares the elevation grid and the water mask and skips forge3d.

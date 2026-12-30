@@ -17,10 +17,10 @@
 ## Setup
 
 ```text
-pip install -r 2026/06_vintage/requirements.txt
+bash scripts/setup.sh
 ```
 
-Includes `matplotlib` (required for export). If the script exits with `Missing packages: matplotlib`, re-run that install in the same venv.
+The locked repo environment includes `matplotlib` (required for export). If the script exits with `Missing packages: matplotlib`, re-run `bash scripts/setup.sh`.
 
 Behind Zscaler, trust the local corporate cert if HTTPS to USGS fails. Do not disable TLS for routine runs.
 
@@ -28,13 +28,13 @@ Behind Zscaler, trust the local corporate cert if HTTPS to USGS fails. Do not di
 2. Run:
 
 ```text
-python scripts/day06_vintage_chattanooga.py
+uv run python scripts/2026/day06_vintage_chattanooga.py
 ```
 
 Hillshade-only smoke test (no topo file yet):
 
 ```text
-python scripts/day06_vintage_chattanooga.py --bbox-only
+uv run python scripts/2026/day06_vintage_chattanooga.py --bbox-only
 ```
 
 Useful flags: `--blend soft-light`, `--layer "Hillshade Multidirectional"`, `--topo-weight 0.55`, `--topo path/to.tif`

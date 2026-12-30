@@ -19,7 +19,7 @@ Centimeter values stay pinned to the top of the screen while the photograph pans
 ## Static sheet
 
 ```text
-python scripts/build_day14_static_map.py
+uv run python scripts/2026/build_day14_static_map.py
 ```
 
 Writes `2026/images/day-14.jpg`: the whole sidewalk, the grid, the point, the photo time, and a 10 cm bar.

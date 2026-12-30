@@ -12,12 +12,11 @@
 From the repository root:
 
 ```text
-pip install -r requirements.txt
-pip install -r 2026/08_utopia/requirements.txt
-python scripts/build_day09_wui_map.py
+bash scripts/setup.sh
+uv run python scripts/2026/build_day09_wui_map.py
 ```
 
-`rasterio` is only in the Day 8 requirements file. It is used to sample the county footprints from the CONUS raster. The script does not load the national grid into memory.
+`rasterio` comes from the locked repo environment. It is used to sample the county footprints from the CONUS raster. The script does not load the national grid into memory.
 
 `--neighborhood 500` switches to the 500 m map. Choices: 100, 250, 500, 750, 1000, 1500. The default is 100 m, the tightest edge. Carlson validated the 500 m map. `--refresh` ignores the cached extract and queries FEMA again. `--raster` overrides the GeoTIFF path.
 

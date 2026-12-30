@@ -1,8 +1,14 @@
 {
-  "name": "tin+topo Environment",
-  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "name": "cts-30-day-map-challenge",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
   "remoteUser": "vscode",
-
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": {
+      "label": "Gallery preview",
+      "onAutoForward": "notify"
+    }
+  },
   "customizations": {
     "vscode": {
       "extensions": [
@@ -23,6 +29,5 @@
       ]
     }
   },
-
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y libkrb5-dev && python -m venv .venv && .venv/bin/python -m pip install --upgrade pip && .venv/bin/python -m pip install --no-cache-dir -r requirements-dev.txt"
+  "postCreateCommand": "bash scripts/setup.sh"
 }

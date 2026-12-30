@@ -48,7 +48,7 @@ Checked against the source grids: nearest neighbor onto this extract matches sam
 Rebuild from the repository root, after the raw files are cached:
 
 ```bash
-python scripts/2026/build_day29_raster.py
+uv run python scripts/2026/build_day29_raster.py
 ```
 
 The FSim archive and the LANDFIRE extract stay in `data/raw/day29/`, which is gitignored. A corporate proxy may need the local Zscaler CA on `SSL_CERT_FILE`. The Forest Service archive is on Box; HTTP/2 to that host can drop the handshake, and HTTP/1.1 succeeds.

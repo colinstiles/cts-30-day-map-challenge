@@ -47,7 +47,7 @@ This mountain also produced a large debris avalanche in 2015. That event is not 
 Rebuild from the repository root:
 
 ```bash
-python scripts/2026/build_day28_valley.py
+uv run python scripts/2026/build_day28_valley.py
 ```
 
 Tiles are cached in `data/raw/day28/`, which is gitignored. A corporate proxy may need the local Zscaler CA on `SSL_CERT_FILE`.
